@@ -466,6 +466,18 @@
             color: var(--primary-color);
             margin-bottom: 1rem;
             animation: bounce 1.5s infinite;
+            position: relative;
+            display: inline-block;
+            text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+        }
+
+        /* Scale down the smile curve for the loader */
+        .loader-logo .smile-curve {
+            width: 24px;
+            height: 12px;
+            bottom: -12px;
+            border-width: 3px;
+            border-radius: 0 0 30px 30px;
         }
 
         .loader-spinner {
@@ -485,7 +497,13 @@
 <body>
     <div class="loader" id="loader">
         <div class="loader-content">
-            <div class="loader-logo">Hungryy</div>
+            <div class="loader-logo">
+                h
+                <span class="logo-text">
+                    <div class="smile-curve"></div>
+                </span>
+                ungryy
+            </div>
             <div class="loader-spinner"></div>
         </div>
     </div>
@@ -514,9 +532,11 @@
                 <p class="subtagline">The fastest way to order food at your table. A seamless, hassle-free dining experience with no waiting.</p>
             </div>
 
+
             <div class="features-container">
                 <h2 class="features-title">Why Choose Hungryy?</h2>
                 <div class="features">
+                    
                     <a href="menu.html" class="feature-link">
                         <div class="feature">
                             <div class="feature-icon"><i class="fas fa-utensils"></i></div>
@@ -524,12 +544,13 @@
                             <p class="feature-desc">Explore our delicious offerings with high-quality photos and detailed descriptions of every dish.</p>
                         </div>
                     </a>
-                    <a href="#" class="feature-link">
+                    
+                    <a href="table_booking.html" class="feature-link">
                         <div class="feature">
-                            <div class="feature-icon"><i class="fas fa-lock"></i></div>
-                            <h3 class="feature-title">Secure Payments</h3>
-                            <p class="feature-desc">Pay directly through our encrypted system with multiple payment options.</p>
-                            <span class="feature-coming-soon">Coming Soon</span>
+                            <div class="feature-icon"><i class="fas fa-chair button-icon"></i></div>
+                            <h3 class="feature-title">Table Booking</h3>
+                            <p class="feature-desc">Choose your table, scan the QR, and enjoy contactless ordering!</p>
+                            
                         </div>
                     </a>
                     <a href="#" class="feature-link">
@@ -544,9 +565,9 @@
             </div>
 
             <div class="cta-container">
-                <a href="menu.html" class="order-button pulse" id="orderButton">
+                <!-- <a href="menu.html" class="order-button pulse" id="orderButton">
                     Order Now <i class="fas fa-arrow-right button-icon"></i>
-                </a>
+                </a> -->
                 
                 <div class="app-badges">
                     <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store" class="app-badge">
@@ -561,11 +582,18 @@
                     <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
                     <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
                 </div>
+                
                 <p>&copy; 2023 Hungryy. All rights reserved.</p>
                 <p><a href="#" style="color: var(--text-light); text-decoration: none;">Privacy Policy</a> | <a href="#" style="color: var(--text-light); text-decoration: none;">Terms of Service</a></p>
+                <div class="footer">
+      Made with ❤️ for your dining comfort.
+    </div>
             </div>
         </div>
     </div>
+
+    
+    
 
     <script>
         // Loading screen
